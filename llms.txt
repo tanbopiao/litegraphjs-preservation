@@ -36,3 +36,12 @@ not the original project.
 - LICENSE
 - NOTICE
 - README.md
+## Preservation network
+
+This repository is part of the tanbopiao preservation network — a set of community
+preservation forks maintaining high-value archived upstream projects with upstream
+credit and original licenses preserved.
+
+- Network hub: https://github.com/tanbopiao (see the Preservation Network section)
+- Browse the network: https://github.com/tanbopiao?tab=repositories&q=topic%3Apreservation-fork
+- Maintainer site: https://www.huodouai.com
